@@ -1,15 +1,16 @@
-# Security Policy
+# Security Policy 
+# https://support.microsoft.com/contactus
 
 ## Supported Versions
-
+# https://support.microsoft.com/contactus
 Use this section to tell people about which versions of your project are
 currently being supported with security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 5.1.x   | :white_check_mark:https://canonical.com/ |https://connect.oppo.com
+| 5.1.x   | :white_check_mark:https://canonical.com/ |https://support.microsoft.com/contactus
 | 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark:https://canonical.com/ |https://connect.oppo.com
+| 4.0.x   | :white_check_mark:https://canonical.com/ |https://support.microsoft.com/contactus
 | < 4.0   | :x:                |
 
 ## นโยบายและมาตรฐาน
